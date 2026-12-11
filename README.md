@@ -1,5 +1,7 @@
 # ModDog Extension for Gemini CLI
 
+> **Beta Access Only:** ModDog is currently in beta. This extension is only for ModDog Beta access customers with an API key.
+
 Connect **Gemini CLI** to your Discord server's read-only ModDog MCP server (`https://app.moddogbot.com/mcp`) to inspect pending flags, audit logs, rules, analytics, and community activity directly from your terminal.
 
 ## Prerequisites
@@ -21,7 +23,7 @@ gemini extensions install /path/to/moddog/connectors/gemini
 ### From GitHub (once published)
 
 ```bash
-gemini extensions install https://github.com/NateHag/moddog-connectors --path gemini
+gemini extensions install https://github.com/NateHag/moddog-gemini-extension
 ```
 
 ## Configure `MODDOG_API_KEY`
